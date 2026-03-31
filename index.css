@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Marcellus&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap');
+
+:root {
+    --black: #05070a;
+    --roast: #1a1512; 
+    --espresso: #45362C; 
+    --brass: #A8977A;
+    --pecan: #D2B48C;
+    --cream: #F5F1E3;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--espresso);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    margin: 0;
+}
+
+h1 {
+    font-family: 'Marcellus', serif;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: var(--espresso);
+    margin-bottom: 30px;
+}
+
+/* CONTAINER */
+.app-container {
+    width: 95vw;
+    max-width: 1000px;
+}
+
+/* FORM ALIGNMENT */
+form {
+    display: flex;
+    align-items: center; /* Vertical alignment fix */
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 50px;
+    width: 100%;
+}
+
+.input-wrapper {
+    display: flex;
+    align-items: center; /* Keeps label and box on one line */
+    gap: 12px;
+}
+
+label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--espresso);
+    white-space: nowrap;
+}
+
+input[type="text"], select {
+    background: var(--espresso);
+    border: 1px solid var(--brass);
+    padding: 12px 15px;
+    border-radius: 10px;
+    color: #fff;
+    font-family: inherit;
+    outline: none;
+    transition: 0.3s;
+}
+
+input[type="submit"] {
+    background: var(--pecan);
+    color: var(--roast);
+    border: none;
+    padding: 13px 25px;
+    border-radius: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+    background: var(--espresso);
+    color: var(--pecan);
+}
+
+/* TABLE BORDER SYSTEM */
+.table-wrapper {
+    width: 100%;
+    border: 2px solid var(--brass); /* The increasing border */
+    border-radius: 15px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: var(--espresso);
+    color: var(--pecan);
+    padding: 18px;
+    text-align: left;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+}
+
+td {
+    padding: 18px;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+/* CHECKBOX & OVERLINE STYLING */
+.complete-check {
+    accent-color: var(--espresso); /* Matches palette */
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+.task-text {
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.completed-task {
+    text-decoration: line-through;
+    color: var(--brass);
+    opacity: 0.5;
+}
+
+/* REMOVE BUTTON */
+.del-btn {
+    background: #ff6b6b;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+}
+.completed-task {
+    text-decoration: line-through;
+    color: var(--brass); /* #A8977A */
+    opacity: 0.5;
+}
+.del-btn:hover { background: #e63946; }
+
+/* RESPONSIVE: VERTICAL FRAME FOR MOBILE */
+@media (max-width: 850px) {
+    form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .input-wrapper {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    input[type="text"], select { width: 100%; }
+}

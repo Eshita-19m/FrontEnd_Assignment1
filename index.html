@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO-DO App</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <h1>TO-DO APP</h1>
+
+    <div class="app-container">
+        <form id="todo-form">
+            <div class="input-wrapper">
+                <label for="task">Task Name</label>
+                <input id="task" type="text" placeholder="Enter Task Name">
+            </div>
+            
+            <div class="input-wrapper">
+                <label for="priority">Priority</label>
+                <select id="priority">
+                    <option value="">Select Priority</option>
+                    <option value="High">High</option>
+                    <option value="Low">Low</option>
+                </select>
+            </div>
+
+            <input type="submit" value="Add Task">
+        </form>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Status</th>
+                        <th>Task</th>
+                        <th>Priority</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="task-body">
+                    </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
